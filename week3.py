@@ -1,7 +1,7 @@
 # def great(name) :
 #     message = f"Hello, {name}!"
 #     return message
-# print(great("wee"))
+# print(great(""))
 
 # def linear(x):
 #     m = 2
@@ -34,3 +34,4 @@ is_even = lambda x: x % 2 == 0 #return True
 print(is_even(4))
 sqs = list(map(square_func, numbers))
 print(sqs)
+print(list(filter(is_even, numbers)))
